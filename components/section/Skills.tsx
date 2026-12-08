@@ -7,26 +7,34 @@ import { ScrollTrigger } from "gsap/ScrollTrigger"
 gsap.registerPlugin(ScrollTrigger)
 
 const technical = [
-  "Shopify", "Liquid", "Online Store 2.0", "Sections", "Blocks",
-  "JSON Templates", "Metafields", "Shopify CLI", "HTML5", "CSS3",
-  "JavaScript", "TypeScript", "ReactJS", "Next.js", "Tailwind CSS",
-  "Sass", "WordPress", "WooCommerce", "PHP", "Elementor",
+  "Shopify", "Shopify Plus", "Liquid", "Online Store 2.0", "Sections",
+  "Blocks", "JSON Templates", "Metafields", "Shopify CLI",
+  "GraphQL Admin API", "Bulk Operations", "Shopify Functions",
+  "Shopify Apps", "React Router", "Prisma", "Node.js", "Python",
+  "HTML5", "CSS3", "JavaScript", "TypeScript", "ReactJS", "Next.js",
+  "Tailwind CSS", "Sass", "WordPress", "WooCommerce", "PHP", "Elementor",
 ]
 
 const ecommerceTools = [
-  "Matrixify", "SparkLayer", "Advanced Shipping Rules", "Candyrack",
-  "Pumper", "Klaviyo", "Judge.me", "Google Analytics 4",
-  "Google Tag Manager", "Core Web Vitals", "PageSpeed Optimization",
+  "Klaviyo Flows & Campaigns", "Matrixify", "SparkLayer", "Shopify Markets",
+  "Search & Discovery", "Shopify Collabs", "Judge.me", "Candyrack",
+  "Advanced Shipping Rules", "Pumper", "GemPages", "JTL-Wawi", "xentral",
+  "Google Merchant Center", "Google Analytics 4", "Google Tag Manager",
+  "Meta Pixel", "Core Web Vitals", "PageSpeed Optimization",
 ]
 
 const automation = [
-  "n8n", "Shopify Flow", "Webhooks", "Google Sheets Integration",
-  "Slack Integration", "Pre-order tagging", "Catalog cleanup",
+  "n8n", "Shopify Flow", "Webhooks", "ERP Integrations",
+  "Cloudflare Workers", "Gemini API", "Claude API", "Telegram Bots",
+  "Google Sheets Integration", "Slack Integration", "Pre-order tagging",
+  "Catalog cleanup",
 ]
 
 const workflow = [
-  "Git", "GitHub", "Figma-to-Shopify", "Claude AI", "Codex",
-  "CRO", "B2B wholesale operations", "OpenCart-to-Shopify migrations",
+  "Git", "GitHub", "Vercel", "Docker", "Playwright", "Vitest",
+  "Figma-to-Shopify", "Claude AI", "Codex", "CRO & A/B Testing",
+  "B2B wholesale operations", "OpenCart-to-Shopify migrations",
+  "Cloudflare", "Screaming Frog",
 ]
 
 export default function Skills() {

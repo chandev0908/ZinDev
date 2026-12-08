@@ -143,11 +143,11 @@ export default function About() {
             </p>
             <p className="about-body text-sm text-muted-foreground leading-relaxed">
               I&apos;m Christian Dalagan, a Shopify Developer and Store Manager with
-              3 years of hands-on experience building custom themes, improving
-              store performance, and managing real ecommerce operations. I work
-              across Liquid, Online Store 2.0, metafields, Shopify Flow,
-              analytics, B2B wholesale, app integrations, WordPress, and
-              migration work.
+              3+ years of hands-on experience building custom themes and apps,
+              migrating stores, and running real ecommerce operations. I work
+              across Liquid, Online Store 2.0, the GraphQL Admin API, bulk
+              operations, Shopify Functions, Klaviyo email, CRO, B2B wholesale,
+              ERP integrations, and OpenCart-to-Shopify migrations.
             </p>
           </div>
 
@@ -188,8 +188,13 @@ export default function About() {
                 <p className="text-xs text-muted-foreground mb-0.5">
                   German B2C/B2B Ecommerce Brand
                 </p>
-                <p className="text-xs text-muted-foreground">
+                <p className="text-xs text-muted-foreground mb-1.5">
                   Jan 2025 - Present
+                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed">
+                  Theme development, custom pre-order and wishlist apps,
+                  Klaviyo campaigns and flows, CRO, and B2B operations for a
+                  store with about 4,600 products.
                 </p>
               </div>
             </div>
@@ -198,13 +203,18 @@ export default function About() {
               <div className="mt-1.5 w-1.5 h-1.5 rounded-full bg-foreground flex-shrink-0" />
               <div>
                 <p className="text-sm font-medium text-foreground mb-0.5">
-                  Freelance Web Developer
+                  Freelance Shopify Developer
                 </p>
                 <p className="text-xs text-muted-foreground mb-0.5">
-                  Shopify & WordPress
+                  Shopify & WordPress clients
                 </p>
-                <p className="text-xs text-muted-foreground">
-                  Jul 2023 - Sep 2025
+                <p className="text-xs text-muted-foreground mb-1.5">
+                  Jul 2023 - Present
+                </p>
+                <p className="text-xs text-muted-foreground leading-relaxed">
+                  OpenCart-to-Shopify migration for Ink Permanent, bulk catalog
+                  restructuring, AOV and Markets work, and theme rebuilds for
+                  brands in Germany and the US.
                 </p>
               </div>
             </div>
