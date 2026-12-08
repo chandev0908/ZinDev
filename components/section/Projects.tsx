@@ -55,10 +55,10 @@ const projects: Project[] = [
     title: "Theme CRO, Performance & B2B",
     client: "German B2C/B2B retailer",
     description:
-      "Ongoing work on the store's Impact theme: a poster + frame upsell with size-matched frames across 7 poster families, gift and home landing pages, and CRO rounds on the product page and homepage. Third-party apps load from Liquid and wait for the first user interaction. Also built a B2B order-confirmation email with net pricing and EU reverse-charge logic, plus a Playwright test suite and a bot-traffic audit.",
+      "Ongoing work on the store's Impact theme: a poster + frame upsell with size-matched frames across 7 poster families, gift and home landing pages, and CRO rounds on the product page and homepage. Performance work took the mobile Lighthouse score from 12 to 60–72: third-party apps now wait for the first user interaction, the hero image is preloaded and layout shift is fixed. Real-user data shows 0 layout shift and passing desktop Core Web Vitals. Also built a B2B order-confirmation email with net pricing and EU reverse-charge logic, plus a Playwright test suite and a bot-traffic audit.",
     stack: ["Liquid", "Impact Theme", "JavaScript", "Shopify Flow", "SparkLayer", "Playwright"],
     category: "Client Work",
-    highlight: { value: "25+", label: "apps deferred until interaction" },
+    highlight: { value: "12 → 60+", label: "mobile Lighthouse score" },
   },
   {
     title: "Bulk Catalog Restructure",
